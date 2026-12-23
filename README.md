@@ -2,7 +2,7 @@
 
 Do an online marketplace's sellers keep selling? This group project follows 1,351 sellers on Olist, a Brazilian e-commerce marketplace, who made a sale in the first quarter of 2018, and checks which of them sold again in the second.
 
-**Dashboard:** [Seller Retention Analysis on Tableau Public](https://public.tableau.com/views/BU7141_Group6_Friday/SellerRetentionAnalysis), published by Martinas Jucys Brady
+**Dashboard:** [Seller Retention Analysis on Tableau Public](https://public.tableau.com/views/OlistSellerRetention/SellerRetentionAnalysis), my copy of the [team workbook](https://public.tableau.com/views/BU7141_Group6_Friday/SellerRetentionAnalysis) published by Martinas Jucys Brady
 
 ## What we found
 
