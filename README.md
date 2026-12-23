@@ -2,7 +2,7 @@
 
 Do an online marketplace's sellers keep selling? This group project follows 1,351 sellers on Olist, a Brazilian e-commerce marketplace, who made a sale in the first quarter of 2018, and checks which of them sold again in the second.
 
-**Dashboard:** [Seller Retention Analysis on Tableau Public](https://public.tableau.com/views/OlistSellerRetention/SellerRetentionAnalysis), my copy of the [team workbook](https://public.tableau.com/views/BU7141_Group6_Friday/SellerRetentionAnalysis) published by Martinas Jucys Brady
+**Dashboard:** [Seller Retention Analysis on Tableau Public](https://public.tableau.com/views/OlistSellerRetention/SellerRetentionAnalysis)
 
 ## What we found
 
@@ -59,12 +59,3 @@ The data is not included. To rebuild the database, run `schema.sql` in MySQL 8, 
 - [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 - [Marketing Funnel by Olist](https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist)
 
-## Team and credits
-
-Group 6 project for Data Management and Visualisation, MSc in Business Analytics and AI in Management, Trinity Business School, October 2026: Anni Cong, Marialena Georgiou, Ola Lønøy Bjørshol, Krish Gupta, Martinas Jucys Brady and Christine Jose Chittilappilly.
-
-- **Krish Gupta:** built the database structure, then imported and checked the final database.
-- **Marialena Georgiou:** cleaned and loaded the data.
-- **Martinas Jucys Brady:** published the Tableau workbook.
-
-The team used AI tools during the project, including Claude (Anthropic) to draft the cleaning, summary table and foreign key scripts. Claude also helped write this README and `retention_queries.sql` afterwards.
